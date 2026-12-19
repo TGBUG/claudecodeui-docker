@@ -18,7 +18,7 @@ permissions:
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
   REGISTRY: ghcr.io
-  DOCKERHUB_IMAGE: libzonda/claudecodeui-docker
+  DOCKERHUB_IMAGE: tgbug/claudecodeui-docker
   UPSTREAM_REPO: siteboon/claudecodeui
 
 jobs:
