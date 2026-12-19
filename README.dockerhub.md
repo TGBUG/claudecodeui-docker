@@ -6,8 +6,8 @@ This image installs `@cloudcli-ai/cloudcli` globally from npm and preinstalls al
 
 ## Image
 
-- `docker.io/libzonda/claudecodeui-docker:latest`
-- `docker.io/libzonda/claudecodeui-docker:<upstream-release-tag>`
+- `docker.io/tgbug/claudecodeui-docker:latest`
+- `docker.io/tgbug/claudecodeui-docker:<upstream-release-tag>`
 
 ## Configuration
 
@@ -67,7 +67,7 @@ docker run -d \
   -v claudecodeui-gemini:/root/.gemini \
   -v claudecodeui-plugins:/root/.claude-code-ui \
   -v /path/to/your/project:/workspace/project \
-  docker.io/libzonda/claudecodeui-docker:latest
+  docker.io/tgbug/claudecodeui-docker:latest
 ```
 
 Open `http://localhost:3001` after startup.
@@ -77,7 +77,7 @@ Open `http://localhost:3001` after startup.
 ```yaml
 services:
   claudecodeui:
-    image: docker.io/libzonda/claudecodeui-docker:latest
+    image: docker.io/tgbug/claudecodeui-docker:latest
     container_name: claudecodeui
     ports:
       - "3001:3001"
