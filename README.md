@@ -10,14 +10,14 @@ This repository installs `@cloudcli-ai/cloudcli` globally from npm and preinstal
 
 Two registries are published:
 
-- `ghcr.io/libzonda/claudecodeui-docker:latest`
-- `ghcr.io/libzonda/claudecodeui-docker:<upstream-release-tag>`
-- `docker.io/libzonda/claudecodeui-docker:latest`
-- `docker.io/libzonda/claudecodeui-docker:<upstream-release-tag>`
+- `ghcr.io/tgbug/claudecodeui-docker:latest`
+- `ghcr.io/tgbug/claudecodeui-docker:<upstream-release-tag>`
+- `docker.io/tgbug/claudecodeui-docker:latest`
+- `docker.io/tgbug/claudecodeui-docker:<upstream-release-tag>`
 
 For most users, Docker Hub is the simplest pull target:
 
-- `docker.io/libzonda/claudecodeui-docker:latest`
+- `docker.io/tgbug/claudecodeui-docker:latest`
 
 ## Configuration
 
@@ -79,7 +79,7 @@ docker run -d \
   -v claudecodeui-gemini:/root/.gemini \
   -v claudecodeui-plugins:/root/.claude-code-ui \
   -v /path/to/your/project:/workspace/project \
-  docker.io/libzonda/claudecodeui-docker:latest
+  docker.io/tgbug/claudecodeui-docker:latest
 ```
 
 Using GHCR:
@@ -97,7 +97,7 @@ docker run -d \
   -v claudecodeui-gemini:/root/.gemini \
   -v claudecodeui-plugins:/root/.claude-code-ui \
   -v /path/to/your/project:/workspace/project \
-  ghcr.io/libzonda/claudecodeui-docker:latest
+  ghcr.io/tgbug/claudecodeui-docker:latest
 ```
 
 Then open `http://localhost:3001`.
@@ -107,7 +107,7 @@ Then open `http://localhost:3001`.
 ```yaml
 services:
   claudecodeui:
-    image: docker.io/libzonda/claudecodeui-docker:latest
+    image: docker.io/tgbug/claudecodeui-docker:latest
     container_name: claudecodeui
     ports:
       - "3001:3001"
