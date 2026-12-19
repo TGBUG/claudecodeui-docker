@@ -10,14 +10,14 @@
 
 当前会同时发布到两个仓库：
 
-- `ghcr.io/libzonda/claudecodeui-docker:latest`
-- `ghcr.io/libzonda/claudecodeui-docker:<上游-release-tag>`
-- `docker.io/libzonda/claudecodeui-docker:latest`
-- `docker.io/libzonda/claudecodeui-docker:<上游-release-tag>`
+- `ghcr.io/tgbug/claudecodeui-docker:latest`
+- `ghcr.io/tgbug/claudecodeui-docker:<上游-release-tag>`
+- `docker.io/tgbug/claudecodeui-docker:latest`
+- `docker.io/tgbug/claudecodeui-docker:<上游-release-tag>`
 
 对大多数用户来说，直接使用 Docker Hub 更方便：
 
-- `docker.io/libzonda/claudecodeui-docker:latest`
+- `docker.io/tgbug/claudecodeui-docker:latest`
 
 ## 配置
 
@@ -79,7 +79,7 @@ docker run -d \
   -v claudecodeui-gemini:/root/.gemini \
   -v claudecodeui-plugins:/root/.claude-code-ui \
   -v /path/to/your/project:/workspace/project \
-  docker.io/libzonda/claudecodeui-docker:latest
+  docker.io/tgbug/claudecodeui-docker:latest
 ```
 
 使用 GHCR：
@@ -97,7 +97,7 @@ docker run -d \
   -v claudecodeui-gemini:/root/.gemini \
   -v claudecodeui-plugins:/root/.claude-code-ui \
   -v /path/to/your/project:/workspace/project \
-  ghcr.io/libzonda/claudecodeui-docker:latest
+  ghcr.io/tgbug/claudecodeui-docker:latest
 ```
 
 启动后访问：`http://localhost:3001`
@@ -107,7 +107,7 @@ docker run -d \
 ```yaml
 services:
   claudecodeui:
-    image: docker.io/libzonda/claudecodeui-docker:latest
+    image: docker.io/tgbug/claudecodeui-docker:latest
     container_name: claudecodeui
     ports:
       - "3001:3001"
